@@ -415,8 +415,9 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; border-radius: var(-
 .navbar .nav-link { min-width: 44px; justify-content: center; }
 .navbar .shop-nav-icon { font-size: 1.65rem; line-height: 1; position: relative; text-decoration: none; padding: 8px; }
 .navbar .shop-nav-icon:focus, .navbar .shop-nav-icon:hover { background: transparent; box-shadow: none; }
-.navbar .shop-toggle { width: 44px; height: 44px; padding: 0; }
-.navbar .shop-toggle::after { margin: -3px 0 0; }
+.navbar .shop-toggle { min-height: 44px; min-width: 44px; }
+.navbar .shop-toggle:focus { box-shadow: none; }
+.navbar .shop-toggle:focus-visible { outline: 1px solid var(--primary); outline-offset: 2px; }
 .shop-cart-badge { position: absolute; top: 0; right: 0; background: var(--primary); color: var(--white); font-size: .65rem; min-width: 17px; line-height: 1; padding: .3em .42em; }
 .shop-page { padding: clamp(24px, 3.2vw, 55px) 0 clamp(56px, 6vw, 100px); }
 .shop-heading { padding-bottom: clamp(20px, 3vw, 44px); margin-bottom: clamp(24px, 3vw, 44px); border-bottom: 1px solid var(--line-subtle); }
