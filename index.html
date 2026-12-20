@@ -29,11 +29,11 @@
       <div class="container-fluid site-container">
         <div class="mobile-tools d-flex d-lg-none">
           <button class="navbar-toggler icon-button" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Otwórz menu"><img src="assets/menu.png" alt="Menu" aria-hidden="true"></button>
-          <button class="icon-button" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
+          <button class="icon-button" type="button" data-bs-toggle="collapse" data-bs-target="#searchPanel" aria-controls="searchPanel" aria-expanded="false" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
         </div>
         <a class="navbar-brand wordmark" href="index.html" aria-label="Srebrna Linia – strona główna" aria-current="page">Srebrna Linia<span aria-hidden="true"></span></a>
         <div class="navbar-actions d-flex order-lg-3">
-          <button class="icon-button d-none d-lg-inline-flex" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
+          <button class="icon-button d-none d-lg-inline-flex" type="button" data-bs-toggle="collapse" data-bs-target="#searchPanel" aria-controls="searchPanel" aria-expanded="false" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
           <button class="icon-button" type="button" disabled aria-label="Konto – w przygotowaniu" title="Konto w przygotowaniu"><img src="assets/konto.png" alt="Profil użytkownika" aria-hidden="true"></button>
           <button class="icon-button" type="button" data-bs-toggle="modal" data-bs-target="#favoritesModal" aria-label="Ulubione produkty"><img src="assets/ulubione.png" alt="Serce" aria-hidden="true"></button>
           <button class="icon-button" type="button" disabled aria-label="Koszyk – w przygotowaniu" title="Koszyk w przygotowaniu"><img src="assets/koszyk.png" alt="Koszyk zakupowy" aria-hidden="true"></button>
@@ -48,6 +48,21 @@
         </div>
       </div>
     </nav>
+    <div class="collapse search-panel" id="searchPanel">
+      <div class="container-fluid site-container">
+        <div class="row justify-content-end">
+          <div class="col-12 col-lg-7 search-content">
+            <label class="visually-hidden" for="searchInput">Nazwa produktu</label>
+            <div class="input-group">
+              <input id="searchInput" type="search" class="form-control" autocomplete="off" placeholder="Szukaj produktów…">
+              <button type="button" class="icon-button search-close" aria-label="Zamknij wyszukiwarkę"><span aria-hidden="true">×</span></button>
+            </div>
+            <ul class="list-unstyled search-results mb-0" id="searchResults"></ul>
+            <p id="searchStatus" role="status" class="form-note search-status mb-0"></p>
+          </div>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main id="main">
@@ -153,7 +168,7 @@
             <p class="blog-kicker">Blog</p>
             <h2 id="blog-title">Nasze artykuły</h2>
             <p>Inspiracje, porady i historie ukryte w detalach.</p>
-            <button type="button" class="text-button blog-link" disabled title="Artykuły w przygotowaniu">Sprawdź <span aria-hidden="true">→</span></button>
+            <button type="button" class="btn brand-button blog-link" disabled title="Artykuły w przygotowaniu">Sprawdź</button>
           </div>
           <div class="col-md-5 d-none d-md-block" aria-hidden="true"></div>
         </div>
@@ -213,9 +228,6 @@
     <div class="footer-bottom"><div class="container-fluid site-container"><div class="row"><div class="col text-center">Srebrna Linia 2026, Agnieszka Widełka</div></div></div></div>
   </footer>
 
-  <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchTitle" aria-hidden="true">
-    <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="searchTitle">Szukaj produktów</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Zamknij"></button></div><div class="modal-body"><label class="form-label" for="searchInput">Nazwa produktu</label><input id="searchInput" type="search" class="form-control" autocomplete="off" placeholder="Np. kolczyki"><ul class="list-unstyled modal-results mt-3 mb-0" id="searchResults"></ul><p id="searchStatus" role="status" class="form-note"></p></div></div></div>
-  </div>
   <div class="modal fade" id="favoritesModal" tabindex="-1" aria-labelledby="favoritesTitle" aria-hidden="true">
     <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="favoritesTitle">Ulubione produkty</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Zamknij"></button></div><div class="modal-body"><ul class="list-unstyled modal-results mb-0" id="favoriteResults"></ul><p id="favoritesStatus" class="form-note mb-0">Nie masz jeszcze ulubionych produktów.</p></div></div></div>
   </div>

@@ -47,13 +47,19 @@ function renderLinks(container, entries, modalId) {
     link.textContent = product.name;
     link.addEventListener('click', event => {
       event.preventDefault();
-      const modal = document.getElementById(modalId);
-      modal.addEventListener('hidden.bs.modal', () => {
+      const goToProduct = () => {
         const card = document.getElementById(product.id);
         card.scrollIntoView({ block: 'center', inline: 'nearest', behavior: motion() });
         card.querySelector('button').focus({ preventScroll: true });
-      }, { once: true });
-      bootstrap.Modal.getOrCreateInstance(modal).hide();
+      };
+      if (modalId) {
+        const modal = document.getElementById(modalId);
+        modal.addEventListener('hidden.bs.modal', goToProduct, { once: true });
+        bootstrap.Modal.getOrCreateInstance(modal).hide();
+      } else {
+        searchPanel.addEventListener('hidden.bs.collapse', goToProduct, { once: true });
+        closeSearch();
+      }
     });
     li.append(link);
     container.append(li);
@@ -73,19 +79,49 @@ products.forEach(product => {
     refreshFavorites();
   });
 });
+const searchPanel = document.querySelector('#searchPanel');
 const searchInput = document.querySelector('#searchInput');
 const searchResults = document.querySelector('#searchResults');
 const searchStatus = document.querySelector('#searchStatus');
+const searchTriggers = [...document.querySelectorAll('[data-bs-target="#searchPanel"]')];
+let lastSearchTrigger = null;
+
+function closeSearch() {
+  bootstrap.Collapse.getOrCreateInstance(searchPanel, { toggle: false }).hide();
+}
 function searchProducts() {
   const query = searchInput.value.trim().toLocaleLowerCase('pl');
+  if (!query) {
+    searchResults.replaceChildren();
+    searchStatus.textContent = '';
+    return;
+  }
   const results = products.filter(product => product.name.toLocaleLowerCase('pl').includes(query));
-  renderLinks(searchResults, results, 'searchModal');
+  renderLinks(searchResults, results);
   searchStatus.textContent = results.length ? 'Wyniki: ' + results.length : 'Nie znaleziono produktów.';
 }
+searchTriggers.forEach(trigger => {
+  trigger.addEventListener('click', () => { lastSearchTrigger = trigger; });
+});
 searchInput.addEventListener('input', searchProducts);
-document.querySelector('#searchModal').addEventListener('shown.bs.modal', () => {
+searchPanel.addEventListener('shown.bs.collapse', () => {
   searchInput.focus();
   searchProducts();
+});
+searchPanel.addEventListener('hide.bs.collapse', () => {
+  if (searchPanel.contains(document.activeElement)) {
+    const trigger = lastSearchTrigger && lastSearchTrigger.getClientRects().length
+      ? lastSearchTrigger
+      : searchTriggers.find(button => button.getClientRects().length);
+    trigger?.focus();
+  }
+});
+searchPanel.querySelector('.search-close').addEventListener('click', closeSearch);
+searchPanel.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    closeSearch();
+  }
 });
 document.querySelector('#newsletterForm').addEventListener('submit', event => {
   event.preventDefault();
