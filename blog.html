@@ -14,7 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="stylesheet" href="style.css?v=20261220-10">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css?v=20261220-11">
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Organization","name":"Srebrna Linia","url":"https://awidelka.github.io/projekt_srebrnalinia/","description":"Projekt sklepu internetowego z biżuterią srebrną."}
   </script>
@@ -34,44 +35,44 @@
         <a class="navbar-brand wordmark" href="index.html" aria-label="Srebrna Linia – strona główna">Srebrna Linia<span aria-hidden="true"></span></a>
         <div class="navbar-actions d-flex order-lg-3">
           <button class="icon-button d-none d-lg-inline-flex" type="button" data-bs-toggle="collapse" data-bs-target="#searchPanel" aria-controls="searchPanel" aria-expanded="false" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
-          <button class="icon-button" type="button" disabled aria-label="Konto – w przygotowaniu" title="Konto w przygotowaniu"><img src="assets/konto.png" alt="Profil użytkownika" aria-hidden="true"></button>
+          <a class="icon-button nav-link shop-nav-icon" href="konto.html" aria-label="Konto"><i class="bi bi-person" aria-hidden="true"></i></a>
           <button class="icon-button" type="button" data-bs-toggle="modal" data-bs-target="#favoritesModal" aria-label="Ulubione produkty"><img src="assets/ulubione.png" alt="Serce" aria-hidden="true"></button>
-          <button class="icon-button" type="button" disabled aria-label="Koszyk – w przygotowaniu" title="Koszyk w przygotowaniu"><img src="assets/koszyk.png" alt="Koszyk zakupowy" aria-hidden="true"></button>
+          <a class="icon-button nav-link shop-nav-icon cart-nav-link" href="koszyk.html" aria-label="Koszyk, 2 produkty"><i class="bi bi-cart" aria-hidden="true"></i><span class="badge rounded-pill shop-cart-badge" id="cartBadge" aria-hidden="true">2</span></a>
         </div>
         <div class="collapse navbar-collapse justify-content-lg-end order-lg-2" id="mainNavigation">
           <ul class="navbar-nav">
             <li class="nav-item dropdown"><button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Kolekcje</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="index.html#kolekcje">Wszystkie kolekcje</a></li><li><a class="dropdown-item" href="index.html#naszyjniki">Naszyjniki</a></li><li><a class="dropdown-item" href="index.html#kolczyki">Kolczyki</a></li><li><a class="dropdown-item" href="index.html#pierscionki">Pierścionki</a></li><li><a class="dropdown-item" href="index.html#bransoletki">Bransoletki</a></li></ul></li>
-            <li class="nav-item dropdown shop-dropdown">
-              <button id="shopMenuToggle" class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false" aria-controls="shopMegaMenu">Sklep</button>
+            <li class="nav-item dropdown shop-dropdown d-flex align-items-center flex-wrap">
+              <a class="nav-link shop-nav-label" href="sklep.html">Sklep</a><button id="shopMenuToggle" class="nav-link dropdown-toggle dropdown-toggle-split shop-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false" aria-controls="shopMegaMenu" aria-label="Rozwiń menu sklepu"></button>
               <div id="shopMegaMenu" class="dropdown-menu shop-mega-menu" aria-labelledby="shopMenuToggle">
                 <div class="container-fluid site-container">
                   <div class="row g-3 g-lg-4 align-items-stretch">
                     <div class="col-12 col-md-6 col-lg-3">
                       <p class="shop-menu-heading" id="shopCategories">Kategorie</p>
                       <ul class="list-unstyled mb-0" aria-labelledby="shopCategories">
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#kolczyki">Kolczyki</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#naszyjniki">Naszyjniki</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#bransoletki">Bransoletki</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#pierscionki">Pierścionki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=kolczyki">Kolczyki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=naszyjniki">Naszyjniki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=bransoletki">Bransoletki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=pierscionki">Pierścionki</a></li>
                           <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Piercing<span class="shop-coming-soon">Wkrótce</span></button></li>
                           <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Nausznice<span class="shop-coming-soon">Wkrótce</span></button></li>
-                          <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Zestawy<span class="shop-coming-soon">Wkrótce</span></button></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=zestawy">Zestawy</a></li>
                           <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Akcesoria<span class="shop-coming-soon">Wkrótce</span></button></li>
-                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="index.html#bestsellery">Zobacz wszystko</a></li>
+                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="sklep.html">Zobacz wszystko</a></li>
                       </ul>
                     </div>
                     <div class="col-12 col-md-6 col-lg-3">
                       <p class="shop-menu-heading" id="shopPopular">Popularne</p>
                       <ul class="list-unstyled mb-0" aria-labelledby="shopPopular">
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#kolczyki">Kolczyki koła</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#kolczyki">Kolczyki sztyfty</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#naszyjniki">Naszyjniki z zawieszkami</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#naszyjniki">Naszyjniki z kamieniami</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#kolczyki">Kolczyki wiszące</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#bransoletki">Bransoletki srebrne</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#bestsellery">Biżuteria srebrna do 199 zł</a></li>
-                          <li><a class="dropdown-item shop-menu-link" href="index.html#kolekcje">Kolekcja Srebro 925</a></li>
-                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="index.html#bestsellery">Oferty specjalne</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=kola">Kolczyki koła</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=sztyfty">Kolczyki sztyfty</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=zawieszki">Naszyjniki z zawieszkami</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=kamienie">Naszyjniki z kamieniami</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=wiszace">Kolczyki wiszące</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=bransoletki">Bransoletki srebrne</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?max=199">Biżuteria srebrna do 199 zł</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html">Kolekcja Srebro 925</a></li>
+                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="sklep.html?promocja=1">Oferty specjalne</a></li>
                       </ul>
                     </div>
                     <div class="col-12 col-lg-6">
@@ -84,7 +85,7 @@
                               <p class="shop-promo-title">Prezenty, które<br class="d-none d-xl-block"> zostają.</p>
                             </div>
                             <div class="col-12 col-sm-auto">
-                              <a class="btn brand-button shop-promo-button" href="index.html#bestsellery">Zobacz oferty <span aria-hidden="true">→</span></a>
+                              <a class="btn brand-button shop-promo-button" href="sklep.html?promocja=1">Zobacz oferty <span aria-hidden="true">→</span></a>
                             </div>
                           </div>
                         </div>
@@ -272,12 +273,12 @@
         <div class="col-12 col-md-4">
           <h2 class="footer-heading d-none d-md-block">Kontakt</h2>
           <button class="footer-toggle d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#footerContact" aria-expanded="false" aria-controls="footerContact">Kontakt <span aria-hidden="true">⌄</span></button>
-          <div class="collapse footer-content" id="footerContact"><p>Sklep w przygotowaniu.</p><p>Projekt zaliczeniowy.</p></div>
+          <div class="collapse footer-content" id="footerContact"><p>Sklep demonstracyjny.</p><p>Projekt zaliczeniowy.</p></div>
         </div>
         <div class="col-12 col-md-3">
           <h2 class="footer-heading d-none d-md-block">Zakupy</h2>
           <button class="footer-toggle d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#footerShopping" aria-expanded="false" aria-controls="footerShopping">Zakupy <span aria-hidden="true">⌄</span></button>
-          <div class="collapse footer-content" id="footerShopping"><a href="index.html#kolekcje">Kolekcje</a><a href="index.html#bestsellery">Bestsellery</a></div>
+          <div class="collapse footer-content" id="footerShopping"><a href="sklep.html">Sklep</a><a href="index.html#kolekcje">Kolekcje</a><a href="koszyk.html">Koszyk</a></div>
         </div>
       </div>
     </div>
@@ -289,6 +290,6 @@
   </div>
   <p class="visually-hidden" id="favoriteStatus" role="status" aria-live="polite"></p>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  <script src="script.js?v=20261220-7"></script>
+  <script src="script.js?v=20261220-11"></script>
 </body>
 </html>

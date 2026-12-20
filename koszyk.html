@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koszyk – Srebrna Linia</title>
+  <meta name="description" content="Przejrzyj przykładowe produkty i podsumowanie koszyka.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Koszyk – Srebrna Linia">
+  <meta property="og:description" content="Przejrzyj przykładowe produkty i podsumowanie koszyka.">
+  <meta property="og:image" content="https://awidelka.github.io/projekt_srebrnalinia/assets/blog-kolczyki.webp">
+  <meta property="og:url" content="https://awidelka.github.io/projekt_srebrnalinia/koszyk.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css?v=20261220-11">
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "WebPage", "name": "Koszyk", "description": "Przejrzyj przykładowe produkty i podsumowanie koszyka.", "url": "https://awidelka.github.io/projekt_srebrnalinia/koszyk.html", "isPartOf": {"@type": "WebSite", "name": "Srebrna Linia", "url": "https://awidelka.github.io/projekt_srebrnalinia/"}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header>
+    <div class="topbar">
+      <div class="container-fluid site-container"><div class="row"><div class="col text-center">Biżuteria ze srebra próby 925</div></div></div>
+    </div>
+    <nav class="navbar navbar-expand-lg" aria-label="Nawigacja główna">
+      <div class="container-fluid site-container">
+        <div class="mobile-tools d-flex d-lg-none">
+          <button class="navbar-toggler icon-button" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Otwórz menu"><img src="assets/menu.png" alt="Menu" aria-hidden="true"></button>
+          <button class="icon-button" type="button" data-bs-toggle="collapse" data-bs-target="#searchPanel" aria-controls="searchPanel" aria-expanded="false" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
+        </div>
+        <a class="navbar-brand wordmark" href="index.html" aria-label="Srebrna Linia – strona główna">Srebrna Linia<span aria-hidden="true"></span></a>
+        <div class="navbar-actions d-flex order-lg-3">
+          <button class="icon-button d-none d-lg-inline-flex" type="button" data-bs-toggle="collapse" data-bs-target="#searchPanel" aria-controls="searchPanel" aria-expanded="false" aria-label="Szukaj produktów"><img src="assets/szukaj.png" alt="Lupa" aria-hidden="true"></button>
+          <a class="icon-button nav-link shop-nav-icon" href="konto.html" aria-label="Konto"><i class="bi bi-person" aria-hidden="true"></i></a>
+          <button class="icon-button" type="button" data-bs-toggle="modal" data-bs-target="#favoritesModal" aria-label="Ulubione produkty"><img src="assets/ulubione.png" alt="Serce" aria-hidden="true"></button>
+          <a class="icon-button nav-link shop-nav-icon cart-nav-link active" aria-current="page" href="koszyk.html" aria-label="Koszyk, 2 produkty"><i class="bi bi-cart" aria-hidden="true"></i><span class="badge rounded-pill shop-cart-badge" id="cartBadge" aria-hidden="true">2</span></a>
+        </div>
+        <div class="collapse navbar-collapse justify-content-lg-end order-lg-2" id="mainNavigation">
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown"><button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Kolekcje</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="index.html#kolekcje">Wszystkie kolekcje</a></li><li><a class="dropdown-item" href="index.html#naszyjniki">Naszyjniki</a></li><li><a class="dropdown-item" href="index.html#kolczyki">Kolczyki</a></li><li><a class="dropdown-item" href="index.html#pierscionki">Pierścionki</a></li><li><a class="dropdown-item" href="index.html#bransoletki">Bransoletki</a></li></ul></li>
+            <li class="nav-item dropdown shop-dropdown d-flex align-items-center flex-wrap">
+              <a class="nav-link shop-nav-label" href="sklep.html">Sklep</a><button id="shopMenuToggle" class="nav-link dropdown-toggle dropdown-toggle-split shop-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false" aria-controls="shopMegaMenu" aria-label="Rozwiń menu sklepu"></button>
+              <div id="shopMegaMenu" class="dropdown-menu shop-mega-menu" aria-labelledby="shopMenuToggle">
+                <div class="container-fluid site-container">
+                  <div class="row g-3 g-lg-4 align-items-stretch">
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <p class="shop-menu-heading" id="shopCategories">Kategorie</p>
+                      <ul class="list-unstyled mb-0" aria-labelledby="shopCategories">
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=kolczyki">Kolczyki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=naszyjniki">Naszyjniki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=bransoletki">Bransoletki</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=pierscionki">Pierścionki</a></li>
+                          <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Piercing<span class="shop-coming-soon">Wkrótce</span></button></li>
+                          <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Nausznice<span class="shop-coming-soon">Wkrótce</span></button></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=zestawy">Zestawy</a></li>
+                          <li><button class="dropdown-item shop-menu-link shop-menu-unavailable" type="button" disabled>Akcesoria<span class="shop-coming-soon">Wkrótce</span></button></li>
+                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="sklep.html">Zobacz wszystko</a></li>
+                      </ul>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                      <p class="shop-menu-heading" id="shopPopular">Popularne</p>
+                      <ul class="list-unstyled mb-0" aria-labelledby="shopPopular">
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=kola">Kolczyki koła</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=sztyfty">Kolczyki sztyfty</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=zawieszki">Naszyjniki z zawieszkami</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=kamienie">Naszyjniki z kamieniami</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?typ=wiszace">Kolczyki wiszące</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?kategoria=bransoletki">Bransoletki srebrne</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html?max=199">Biżuteria srebrna do 199 zł</a></li>
+                          <li><a class="dropdown-item shop-menu-link" href="sklep.html">Kolekcja Srebro 925</a></li>
+                          <li><a class="dropdown-item shop-menu-link shop-menu-emphasis" href="sklep.html?promocja=1">Oferty specjalne</a></li>
+                      </ul>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                      <div class="card shop-promo h-100">
+                        <img class="card-img-top shop-promo-image" src="assets/menu-swieta.webp" alt="Srebrne kolczyki i naszyjnik obok petrolowego pudełka prezentowego z kremową wstążką" width="960" height="720" loading="lazy" decoding="async">
+                        <div class="card-body d-flex align-items-center">
+                          <div class="row g-3 align-items-center w-100">
+                            <div class="col-12 col-sm">
+                              <p class="shop-promo-kicker">Świąteczny wybór · Srebro 925</p>
+                              <p class="shop-promo-title">Prezenty, które<br class="d-none d-xl-block"> zostają.</p>
+                            </div>
+                            <div class="col-12 col-sm-auto">
+                              <a class="btn brand-button shop-promo-button" href="sklep.html?promocja=1">Zobacz oferty <span aria-hidden="true">→</span></a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="collapse search-panel" id="searchPanel">
+      <div class="container-fluid site-container">
+        <div class="row justify-content-end">
+          <div class="col-12 col-lg-7 search-content">
+            <label class="visually-hidden" for="searchInput">Nazwa produktu</label>
+            <div class="input-group">
+              <input id="searchInput" type="search" class="form-control" autocomplete="off" placeholder="Szukaj produktów…">
+              <button type="button" class="icon-button search-close" aria-label="Zamknij wyszukiwarkę"><span aria-hidden="true">×</span></button>
+            </div>
+            <ul class="list-unstyled search-results mb-0" id="searchResults"></ul>
+            <p id="searchStatus" role="status" class="form-note search-status mb-0"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shop-page "><div class="container-fluid site-container"><nav class="journal-breadcrumb" aria-label="Okruszki"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Strona główna</a></li><li class="breadcrumb-item"><a href="sklep.html">Sklep</a></li><li class="breadcrumb-item active" aria-current="page">Koszyk</li></ol></nav><div class="shop-heading"><h1>Twój koszyk</h1><p class="shop-muted">To przykładowy koszyk. Nic nie zostanie kupione ani zapisane.</p></div>
+ <div class="row g-4 g-lg-5 align-items-start"><div class="col-12 col-lg-8">
+ <div class="table-responsive shop-table-wrap" tabindex="0" aria-label="Produkty w koszyku — tabela przewijana w razie potrzeby"><table class="table align-middle shop-table cart-table"><thead><tr><th scope="col">Produkt</th><th scope="col">Cena</th><th scope="col">Ilość</th><th scope="col">Wartość</th><th scope="col"><span class="visually-hidden">Usuń</span></th></tr></thead><tbody id="cartItems"><tr data-cart-id="aura"><td><div class="d-flex align-items-center gap-3"><img class="cart-thumb" src="assets/blog-kolczyki.webp" alt="Srebrne kolczyki koła Aura na kremowym tle"><div><a class="cart-item-name" href="produkt.html?id=aura">Kolczyki Aura</a><p class="shop-muted small mb-0">15 mm · Srebro 925</p></div></div></td><td>139,00 zł</td><td><label class="visually-hidden" for="cartQty0">Liczba sztuk: Kolczyki Aura</label><input type="number" id="cartQty0" class="form-control cart-qty" min="1" max="20" value="1"></td><td>139,00 zł</td><td><button class="icon-button cart-remove" type="button" aria-label="Usuń" title="Usuń: Kolczyki Aura"><i class="bi bi-trash" aria-hidden="true"></i></button></td></tr><tr data-cart-id="linia"><td><div class="d-flex align-items-center gap-3"><img class="cart-thumb" src="assets/blog-naszyjnik.webp" alt="Delikatny srebrny naszyjnik Linia na jasnym tle"><div><a class="cart-item-name" href="produkt.html?id=linia">Naszyjnik Linia</a><p class="shop-muted small mb-0">40 cm · Srebro 925</p></div></div></td><td>159,00 zł</td><td><label class="visually-hidden" for="cartQty1">Liczba sztuk: Naszyjnik Linia</label><input type="number" id="cartQty1" class="form-control cart-qty" min="1" max="20" value="1"></td><td>159,00 zł</td><td><button class="icon-button cart-remove" type="button" aria-label="Usuń" title="Usuń: Naszyjnik Linia"><i class="bi bi-trash" aria-hidden="true"></i></button></td></tr></tbody></table></div>
+ <p class="d-none" id="cartEmpty" role="status">Twój koszyk jest pusty. <a href="sklep.html">Wróć do sklepu</a>.</p><div class="row mt-4"><div class="col-12 col-md-8"><form id="couponForm"><label for="couponCode" class="form-label">Kod rabatowy (demo)</label><div class="input-group shop-coupon"><input type="text" class="form-control" id="couponCode" autocomplete="off" placeholder="SREBRO10"><button class="btn brand-button" type="submit">Zastosuj</button></div><p class="form-note" id="couponStatus" role="status">Przykładowy kod: SREBRO10.</p></form></div></div><a class="text-button shop-back mt-3" href="sklep.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Kontynuuj zakupy</a></div>
+ <div class="col-12 col-lg-4"><div class="card shop-summary"><div class="card-body"><h2 class="shop-section-title">Podsumowanie</h2><dl class="shop-totals"><div><dt>Wartość produktów</dt><dd id="cartSubtotal">298,00 zł</dd></div><div id="cartDiscountRow" class="d-none"><dt>Rabat demo</dt><dd id="cartDiscount">0,00 zł</dd></div><div><dt>Dostawa</dt><dd id="cartShipping">14,99 zł</dd></div><div class="shop-total"><dt>Razem</dt><dd id="cartTotal" aria-live="polite">312,99 zł</dd></div></dl><a id="checkoutLink" class="btn brand-button w-100" href="zamowienie.html">Przejdź do kasy</a><p class="shop-demo mt-3">Cena i dostawa są przykładowe.</p></div></div></div></div></div></main>
+
+  <footer class="site-footer" id="kontakt">
+    <div class="container-fluid site-container footer-container">
+      <div class="row g-0 g-md-4">
+        <div class="col-md-5 d-none d-md-block"><a class="wordmark footer-brand" href="index.html">Srebrna Linia</a><p>Biżuteria, która zostaje.</p></div>
+        <div class="col-12 col-md-4">
+          <h2 class="footer-heading d-none d-md-block">Kontakt</h2>
+          <button class="footer-toggle d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#footerContact" aria-expanded="false" aria-controls="footerContact">Kontakt <span aria-hidden="true">⌄</span></button>
+          <div class="collapse footer-content" id="footerContact"><p>Sklep demonstracyjny.</p><p>Projekt zaliczeniowy.</p></div>
+        </div>
+        <div class="col-12 col-md-3">
+          <h2 class="footer-heading d-none d-md-block">Zakupy</h2>
+          <button class="footer-toggle d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#footerShopping" aria-expanded="false" aria-controls="footerShopping">Zakupy <span aria-hidden="true">⌄</span></button>
+          <div class="collapse footer-content" id="footerShopping"><a href="sklep.html">Sklep</a><a href="index.html#kolekcje">Kolekcje</a><a href="koszyk.html">Koszyk</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="container-fluid site-container"><div class="row"><div class="col text-center">Srebrna Linia 2026, Agnieszka Widełka</div></div></div></div>
+  </footer>
+
+  <div class="modal fade" id="favoritesModal" tabindex="-1" aria-labelledby="favoritesTitle" aria-hidden="true">
+    <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="favoritesTitle">Ulubione produkty</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Zamknij"></button></div><div class="modal-body"><ul class="list-unstyled modal-results mb-0" id="favoriteResults"></ul><p id="favoritesStatus" class="form-note mb-0">Nie masz jeszcze ulubionych produktów.</p></div></div></div>
+  </div>
+  <p class="visually-hidden" id="favoriteStatus" role="status" aria-live="polite"></p>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js?v=20261220-11"></script>
+</body>
+</html>
