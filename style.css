@@ -60,8 +60,10 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; }
 .search-panel { background: var(--background); }
 .search-content { padding-top: 8px; padding-bottom: 18px; }
 .search-content .input-group { flex-wrap: nowrap; }
-.search-content .form-control { min-width: 0; border-right: 0; }
-.search-close { min-height: 52px; border: 1px solid var(--text-muted); background: var(--white); font-size: 1.6rem; line-height: 1; }
+.search-content .form-control { min-width: 0; background: var(--accent); }
+.search-content .form-control:focus { background: var(--white); }
+.search-close { min-height: 52px; border: 0; background: var(--accent); font-size: 1.6rem; line-height: 1; box-shadow: inset 0 -1px 0 var(--text-muted); }
+.search-close:hover:not(:disabled) { background: var(--accent); color: var(--secondary); }
 .search-results a { display: flex; align-items: center; min-height: 44px; padding: .5rem .75rem; border-bottom: 1px solid var(--accent); }
 .search-results a:hover { background: var(--accent); }
 .search-status:empty { display: none; }
@@ -111,23 +113,24 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; }
 .gallery-arrow:disabled { opacity: .6; }
 .product-gallery.expanded .gallery-arrow { display: none!important; }
 .blog { margin-bottom: 0; }
-.blog-banner { min-height: clamp(300px, 34vw, 520px); background: var(--accent); }
-.blog-copy { padding: clamp(28px, 4vw, 70px); display: flex; flex-direction: column; align-items: flex-start; }
+.blog-banner { background: var(--accent); }
+.blog-copy { padding: clamp(24px, 3vw, 48px); display: flex; flex-direction: column; align-items: flex-start; }
 .blog-kicker { text-transform: uppercase; font-size: .8rem; font-weight: 700; letter-spacing: .16em; margin-bottom: .6rem; }
 .blog-copy h2, .newsletter h2 { font-size: clamp(2.5rem, 4.7vw, 5rem); margin-bottom: .9rem; }
 .blog-copy p:not(.blog-kicker), .newsletter p { font-size: 1rem; max-width: 34rem; }
-.blog-link { margin-top: auto; text-decoration: none; }
+.blog-copy p:not(.blog-kicker) { margin-bottom: 0; }
+.blog-link { margin-top: 1.25rem; text-decoration: none; }
 .benefits { margin-bottom: clamp(64px, 8vw, 150px); padding: 24px 0; }
 .benefit { min-height: 64px; display: flex; align-items: center; justify-content: center; gap: clamp(10px, 1.4vw, 26px); padding: .7rem; font-size: .9rem; font-weight: 700; border-right: 1px solid var(--secondary); }
 .benefits .col-12:last-child .benefit { border-right: 0; }
 .benefit img { width: 44px; height: 44px; object-fit: contain; }
-.newsletter { background: var(--accent); padding: clamp(32px, 4.5vw, 75px) 0; }
-.newsletter-photo { min-height: 260px; height: 100%; aspect-ratio: .86; background: var(--white); }
-.newsletter form { margin-top: clamp(1.3rem, 2.7vw, 3.7rem); }
+.newsletter { background: var(--accent); padding: clamp(24px, 2.8vw, 46px) 0; }
+.newsletter-photo { aspect-ratio: .95; max-height: 220px; background: var(--white); }
+.newsletter form { margin-top: clamp(1rem, 1.6vw, 1.6rem); }
 .form-label { font-weight: 600; font-size: .85rem; color: var(--text); }
-.form-control { background: var(--white); color: var(--text); border: 1px solid var(--text-muted); border-radius: 0; min-height: 52px; }
+.form-control { background: var(--white); color: var(--text); border: 0; border-radius: 0; min-height: 52px; box-shadow: inset 0 -1px 0 var(--text-muted); }
 .form-control::placeholder { color: var(--text-muted); }
-.form-control:focus { border-color: var(--primary); box-shadow: none; outline: 3px solid var(--primary); outline-offset: 2px; }
+.form-control:focus { background: var(--background); color: var(--text); outline: none; box-shadow: inset 0 -3px 0 var(--primary); }
 .form-note { font-size: .8rem!important; color: var(--text-muted); margin: .75rem 0 0; }
 .site-footer { background: var(--primary); color: var(--white); }
 .footer-container { padding-top: 44px; padding-bottom: 32px; }
@@ -194,8 +197,7 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; }
   .gallery-arrow { top: 30%; }
   .blog .site-container { padding: 0; }
   .blog { margin-bottom: 0; }
-  .blog-banner { min-height: 275px; }
-  .blog-copy { padding: 30px 28px; }
+  .blog-copy { padding: 24px 28px; }
   .blog-copy h2 { font-size: 2.7rem; }
   .benefits { padding: 22px 0; margin-bottom: 0; }
   .benefit { border: 0; justify-content: flex-start; gap: 26px; min-height: 72px; padding: .6rem .5rem; }
