@@ -272,7 +272,7 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; border-radius: var(-
 .shop-mega-menu .shop-menu-link:hover,
 .shop-mega-menu .shop-menu-link:focus-visible { background: var(--accent); color: var(--primary); }
 .shop-mega-menu .shop-menu-link:focus-visible { outline-offset: -2px; }
-.shop-mega-menu .shop-menu-emphasis { color: var(--primary); font-weight: 700; text-decoration: underline; text-underline-offset: .24em; }
+.shop-mega-menu .shop-menu-emphasis { color: var(--primary); font-weight: 700; text-decoration: none; }
 .shop-mega-menu .shop-menu-unavailable { color: var(--text-muted); justify-content: space-between; gap: .4rem; pointer-events: none; }
 .shop-coming-soon { font-size: .67rem; font-weight: 600; white-space: nowrap; }
 .shop-promo { border: 0; overflow: hidden; border-radius: var(--radius); background: var(--primary); color: var(--white); }
@@ -299,7 +299,7 @@ button, .btn, .nav-link, .dropdown-item { min-height: 44px; border-radius: var(-
 }
 
 /* BLOG */
-.navbar-nav .nav-link.active { color: var(--primary); text-decoration: underline; text-underline-offset: .4rem; }
+.navbar-nav .nav-link.active { color: var(--primary); background: var(--accent); font-weight: 700; text-decoration: none; }
 .blog-home-action { padding: 0 clamp(24px, 3vw, 48px) 28px; display: flex; justify-content: flex-start; }
 .blog-home-action .brand-button { min-width: min(100%, 245px); }
 .blog-card { border: 0; border-radius: var(--radius); background: var(--white); color: var(--text); overflow: hidden; min-width: 0; }
